@@ -204,7 +204,6 @@ var g=document.getElementById('shelf');if(g&&b.hasAttribute('data-jump'))g.scrol
 });});})();
 </script>
 <script>
-(function(){if(location.hash==='#readers-kit')location.replace('readers-kit-r7d2/');})();
 (function(){var dl=null,ask=null;
 function getDL(){if(!ask&&window.claude&&claude.use){ask=claude.use('downloads').then(function(d){dl=d;return d}).catch(function(){return null})}return ask||Promise.resolve(null)}
 setTimeout(getDL,50);
